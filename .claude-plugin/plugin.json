@@ -1,0 +1,12 @@
+{
+  "name": "matrix",
+  "description": "Matrix channel for Claude Code — E2EE messaging bridge with built-in access control. Manage pairing, allowlists, and room policy via /matrix:access.",
+  "version": "0.0.1",
+  "keywords": [
+    "matrix",
+    "messaging",
+    "channel",
+    "mcp",
+    "e2ee"
+  ]
+}

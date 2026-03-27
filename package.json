@@ -1,0 +1,17 @@
+{
+  "name": "claude-channel-matrix",
+  "version": "0.0.2",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "start": "npm install --silent && npx tsx server.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "marked": "^15.0.0",
+    "matrix-encrypt-attachment": "^1.0.0",
+    "matrix-js-sdk": "^41.0.0",
+    "node-indexeddb": "^6.0.3",
+    "tsx": "^4.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+indexeddb/
+*.log
+.env
+approved/
+inbox/
+mcp-dev.json
